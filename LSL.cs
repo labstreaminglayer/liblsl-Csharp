@@ -869,9 +869,9 @@ namespace LSL
      */
     public class LostException : System.Exception
     {
-        public LostException(string message = "", System.Exception inner = null) { }
+        public LostException(string message = "", System.Exception inner = null) : base(message, inner) { }
         protected LostException(System.Runtime.Serialization.SerializationInfo info,
-            System.Runtime.Serialization.StreamingContext context)
+            System.Runtime.Serialization.StreamingContext context) : base(info, context)
         { }
     }
 
@@ -880,9 +880,9 @@ namespace LSL
      */
     public class InternalException : System.Exception
     {
-        public InternalException(string message = "", System.Exception inner = null) { }
+        public InternalException(string message = "", System.Exception inner = null) : base(message, inner) { }
         protected InternalException(System.Runtime.Serialization.SerializationInfo info,
-            System.Runtime.Serialization.StreamingContext context)
+            System.Runtime.Serialization.StreamingContext context) : base(info, context)
         { }
     }
     #endregion
